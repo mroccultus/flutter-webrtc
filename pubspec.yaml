@@ -8,12 +8,19 @@ environment:
 
 dependencies:
   collection: ^1.17.0
-  dart_webrtc: ^1.5.3+hotfix.3
+  dart_webrtc: #^1.5.3+hotfix.3
+    git:
+      url: https://github.com/mroccultus/dart-webrtc.git
+      ref: local/adjust-volume
+
   flutter:
     sdk: flutter
   path_provider: ^2.0.2
   web: ^1.0.0
-  webrtc_interface: ^1.2.2+hotfix.2
+  webrtc_interface: #^1.2.2+hotfix.2
+    git:
+      url: https://github.com/mroccultus/webrtc-interface.git
+      ref: feat/adjust-volume
 
 dev_dependencies:
   flutter_test:
